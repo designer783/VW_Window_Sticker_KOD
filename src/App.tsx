@@ -1,4 +1,4 @@
-﻿import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { 
   Search, FileText, ChevronDown, CheckCircle2, XCircle, 
@@ -277,7 +277,7 @@ export default function App() {
             </span>
           </div>
           
-          <h1 className="text-4xl sm:text-6xl lg:text-7xl xl:text-[80px] font-serif-luxury font-medium text-[#001E50] leading-[1.05] tracking-tight">
+          <h1 className="text-[2.2rem] leading-tight sm:text-6xl lg:text-7xl xl:text-[80px] font-serif-luxury font-medium text-[#001E50] leading-[1.05] tracking-tight">
             VW Window Sticker <br className="hidden sm:inline" />
             <span className="italic font-normal">Lookup by VIN</span>
           </h1>
@@ -288,7 +288,7 @@ export default function App() {
 
         {/* Floating Framed Search Card (Reference Center Piece) */}
         <div id="vin-lookup-form" className="max-w-xl mx-auto mb-10 relative z-20">
-          <div className="ref-card p-6 sm:p-8 shadow-xl border border-[#DFE4E8] bg-white">
+          <div className="ref-card p-4 sm:p-8 shadow-xl border border-[#DFE4E8] bg-white">
             
             {/* Mode Selector Tabs */}
             <div className="flex flex-wrap items-center justify-center gap-2 mb-6">
@@ -501,7 +501,7 @@ export default function App() {
       {/* ============================================================
           EDITORIAL STATEMENT — "The Official Monroney Record"
       ============================================================ */}
-      <section className="py-20 max-w-4xl mx-auto px-5 sm:px-7 lg:px-10 text-center">
+      <section className="py-12 sm:py-20 max-w-4xl mx-auto px-5 sm:px-7 lg:px-10 text-center">
         <span className="font-serif text-xs uppercase tracking-[0.25em] text-[#005EA8] block mb-3">
           Volkswagen Heritage
         </span>
@@ -516,7 +516,7 @@ export default function App() {
       {/* ============================================================
           FEATURE BENTO — "Everything on Your Original VW Window Sticker"
       ============================================================ */}
-      <section id="everything" className="py-16 max-w-7xl mx-auto px-5 sm:px-7 lg:px-10">
+      <section id="everything" className="py-10 sm:py-16 max-w-7xl mx-auto px-5 sm:px-7 lg:px-10">
         <div className="mb-12 text-center max-w-3xl mx-auto">
           <span className="font-serif text-xs uppercase tracking-[0.25em] text-[#005EA8] block mb-2">Production Archive</span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-serif-luxury font-medium text-[#001E50] tracking-tight mb-4">
@@ -588,7 +588,7 @@ export default function App() {
       {/* ============================================================
           SAMPLE STICKER & INTERACTIVE LENS (Split Luxury Showcase)
       ============================================================ */}
-      <section className="py-20 bg-[#DFE4E8] border-y border-[#DFE4E8]">
+      <section className="py-12 sm:py-20 bg-[#DFE4E8] border-y border-[#DFE4E8]">
         <div className="max-w-7xl mx-auto px-5 sm:px-7 lg:px-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             
@@ -632,7 +632,7 @@ export default function App() {
               <div className="pt-2 flex flex-col sm:flex-row gap-4">
                 <button
                   onClick={() => setShowSampleModal(true)}
-                  className="btn-primary text-xs py-3.5 px-8"
+                  className="btn-primary w-full sm:w-auto text-xs py-3.5 px-8"
                 >
                   View Sample Window Sticker
                 </button>
@@ -641,7 +641,7 @@ export default function App() {
                     const el = document.getElementById('vin-lookup-form');
                     el?.scrollIntoView({ behavior: 'smooth' });
                   }}
-                  className="btn-secondary text-xs py-3.5 px-8"
+                  className="btn-secondary w-full sm:w-auto text-xs py-3.5 px-8"
                 >
                   Lookup Your VIN
                 </button>
@@ -655,7 +655,7 @@ export default function App() {
       {/* ============================================================
           WHY CHOOSE US — 4-Card Luxury Grid
       ============================================================ */}
-      <section className="py-20 max-w-7xl mx-auto px-5 sm:px-7 lg:px-10">
+      <section className="py-12 sm:py-20 max-w-7xl mx-auto px-5 sm:px-7 lg:px-10">
         <div className="mb-14 text-center max-w-2xl mx-auto">
           <span className="font-serif text-xs uppercase tracking-[0.25em] text-[#005EA8] block mb-2">Verified Reliability</span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-serif-luxury font-medium text-[#001E50] tracking-tight">
@@ -709,7 +709,7 @@ export default function App() {
       {/* ============================================================
           TRENDING STYLE BENTO CAROUSEL (Floréa Reference Section)
       ============================================================ */}
-      <section className="py-20 bg-[#DFE4E8] border-y border-[#DFE4E8]">
+      <section className="py-12 sm:py-20 bg-[#DFE4E8] border-y border-[#DFE4E8]">
         <div className="max-w-7xl mx-auto px-5 sm:px-7 lg:px-10">
           
           <div className="flex items-center justify-between mb-10">
@@ -808,7 +808,7 @@ export default function App() {
       {/* ============================================================
           HOW TO GET A VW WINDOW STICKER (Numbered Guide)
       ============================================================ */}
-      <section className="py-20 max-w-5xl mx-auto px-5 sm:px-7 lg:px-10">
+      <section className="py-12 sm:py-20 max-w-5xl mx-auto px-5 sm:px-7 lg:px-10">
         <div className="mb-14 text-center">
           <span className="font-serif text-xs uppercase tracking-[0.25em] text-[#005EA8] block mb-2">Instructions</span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-serif-luxury font-medium text-[#001E50] tracking-tight">
@@ -887,7 +887,7 @@ export default function App() {
       {/* ============================================================
           SUPPORTED VW MODELS GRID
       ============================================================ */}
-      <section className="py-20 bg-[#DFE4E8] border-y border-[#DFE4E8]">
+      <section className="py-12 sm:py-20 bg-[#DFE4E8] border-y border-[#DFE4E8]">
         <div className="max-w-7xl mx-auto px-5 sm:px-7 lg:px-10">
           <div className="mb-10 text-center max-w-2xl mx-auto">
             <span className="font-serif text-xs uppercase tracking-[0.25em] text-[#005EA8] block mb-2">Model Catalog</span>
@@ -899,30 +899,23 @@ export default function App() {
             </p>
           </div>
 
-          <div className="overflow-x-auto ref-card p-2">
-            <table className="w-full text-center text-xs sm:text-sm">
-              <tbody className="divide-y divide-[#DFE4E8]">
-                {[
-                  ["Tiguan", "Atlas", "Arteon", "Virtus"],
-                  ["Golf", "Taos", "Golf GTI", "Nivus"],
-                  ["Jetta", "ID.4", "Golf R", "Tiago"],
-                  ["Passat", "ID. Buzz", "Polo", "Scirocco"]
-                ].map((row, rIdx) => (
-                  <tr key={rIdx} className="hover:bg-[#F4F6F8] transition-colors">
-                    {row.map((cell, cIdx) => (
-                      <td key={cIdx} className="p-4 font-medium text-[#001E50] border-r border-[#DFE4E8] last:border-r-0">
-                        <button
-                          onClick={() => { setSearchValue(cell); setActiveTab('vin'); window.scrollTo({ top: 0, behavior: 'smooth' }); }}
-                          className="hover:text-[#00B0F0] transition-colors cursor-pointer"
-                        >
-                          {cell}
-                        </button>
-                      </td>
-                    ))}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
+          <div className="ref-card p-4 sm:p-6">
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3 text-center text-xs sm:text-sm">
+              {[
+                "Tiguan", "Atlas", "Arteon", "Virtus",
+                "Golf", "Taos", "Golf GTI", "Nivus",
+                "Jetta", "ID.4", "Golf R", "Tiago",
+                "Passat", "ID. Buzz", "Polo", "Scirocco"
+              ].map((model, idx) => (
+                <button
+                  key={idx}
+                  onClick={() => { setSearchValue(model); setActiveTab('vin'); window.scrollTo({ top: 0, behavior: 'smooth' }); }}
+                  className="p-3 sm:p-4 rounded-xl font-medium text-[#001E50] border border-[#DFE4E8] bg-[#F4F6F8] hover:bg-white hover:border-[#00B0F0] hover:text-[#00B0F0] transition-all cursor-pointer shadow-sm"
+                >
+                  {model}
+                </button>
+              ))}
+            </div>
           </div>
         </div>
       </section>
@@ -930,7 +923,7 @@ export default function App() {
       {/* ============================================================
           RECENTLY SEARCHED VINS — Live Feed
       ============================================================ */}
-      <section className="py-20 max-w-7xl mx-auto px-5 sm:px-7 lg:px-10">
+      <section className="py-12 sm:py-20 max-w-7xl mx-auto px-5 sm:px-7 lg:px-10">
         <div className="flex flex-col md:flex-row md:items-center justify-between mb-10 gap-4">
           <div>
             <span className="font-serif text-xs uppercase tracking-[0.25em] text-[#005EA8] block mb-1">Live Feed</span>
@@ -955,7 +948,7 @@ export default function App() {
                 <span className="text-[10px] font-mono uppercase text-[#6B7A99]">{item.year} {item.model}</span>
                 <ArrowRight className="w-3 h-3 text-[#00B0F0] opacity-0 group-hover:opacity-100 transition-opacity" />
               </div>
-              <div className="font-mono text-xs sm:text-sm font-semibold text-[#001E50] group-hover:text-[#005EA8] transition-colors">
+              <div className="font-mono text-xs sm:text-sm font-semibold text-[#001E50] group-hover:text-[#00B0F0] transition-colors">
                 {item.vin}
               </div>
             </button>
@@ -966,7 +959,7 @@ export default function App() {
       {/* ============================================================
           FAQ SECTION — Collapsible Accordion
       ============================================================ */}
-      <section id="faq" className="py-20 max-w-4xl mx-auto px-5 sm:px-7 lg:px-10">
+      <section id="faq" className="py-12 sm:py-20 max-w-4xl mx-auto px-5 sm:px-7 lg:px-10">
         <div className="mb-12 text-center">
           <div className="btn-black-pill text-[10px] py-1 px-3 mb-3 inline-flex">
             Knowledge Base
@@ -1007,12 +1000,12 @@ export default function App() {
       {/* ============================================================
           BOTTOM LUXURY VISUAL BANNER (Floréa Reference Style)
       ============================================================ */}
-      <section className="py-20 bg-[#001E50] text-[#F4F6F8] relative overflow-hidden">
+      <section className="py-12 sm:py-20 bg-[#001E50] text-[#F4F6F8] relative overflow-hidden">
         <div className="max-w-5xl mx-auto px-5 sm:px-7 lg:px-10 text-center relative z-10">
           <span className="font-serif text-xs uppercase tracking-[0.25em] text-[#00B0F0] block mb-3">
             Instant Factory Verification
           </span>
-          <h2 className="text-4xl sm:text-6xl font-serif-luxury font-medium tracking-tight mb-6 text-[#F4F6F8]">
+          <h2 className="text-3xl sm:text-5xl lg:text-6xl font-serif-luxury font-medium tracking-tight mb-6 text-[#F4F6F8]">
             Authenticity With Every VIN
           </h2>
           <p className="text-[#A8C4E0] text-sm sm:text-base max-w-xl mx-auto mb-8 leading-relaxed">
@@ -1021,13 +1014,13 @@ export default function App() {
           <div className="flex flex-col sm:flex-row justify-center gap-4">
             <a
               href="#vin-lookup-form"
-              className="btn-primary !bg-[#00B0F0] !text-[#001E50] hover:!bg-[#F4F6F8] text-xs py-4 px-10"
+              className="btn-primary w-full sm:w-auto !bg-[#00B0F0] !text-[#001E50] hover:!bg-[#F4F6F8] text-xs py-4 px-10"
             >
               Get Your Window Sticker
             </a>
             <button
               onClick={() => setShowSampleModal(true)}
-              className="btn-secondary !bg-transparent !text-[#F4F6F8] !border-[#1A3875] hover:!border-[#00B0F0] text-xs py-4 px-10"
+              className="btn-secondary w-full sm:w-auto !bg-transparent !text-[#F4F6F8] !border-[#1A3875] hover:!border-[#00B0F0] text-xs py-4 px-10"
             >
               View Sample Sticker
             </button>
