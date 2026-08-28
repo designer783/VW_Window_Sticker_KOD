@@ -1,0 +1,8 @@
+{
+  "name": "GM Window Sticker",
+  "description": "Official GM Window Sticker Lookup by VIN – Get Original Factory Sticker, MSRP, Factory Options, and Specs on gmwindowsticker.com",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
